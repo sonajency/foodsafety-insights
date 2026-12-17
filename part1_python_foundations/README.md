@@ -41,3 +41,13 @@ ChatGPT assisted with coding and explanations.
 
 ## Review notes
 Run from this folder with the supplied data directory. Watch means an A-band score with at least two critical violations (analytical threshold). ZIP prefixes are inferred from observed data. Invalid violation codes can understate recomputed totals; no retained violations implies zero for score repair. Closure/reopening sets do not establish chronological order. AI also assisted with notebook review and corrections.
+## Validation and Limitations
+
+- Original inspections: 32,439
+- Valid inspections: 31,739
+- Removed inspections: 700
+- Original violations: 102,404
+- Valid violations: 101,452
+- Risk classification totals were verified.
+- Reopening counts indicate recorded events,
+  not necessarily their chronological order.
