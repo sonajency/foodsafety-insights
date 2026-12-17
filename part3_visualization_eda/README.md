@@ -8,3 +8,13 @@ Initial cycle visits are the main analysis population. Invalid scores are repair
 
 ## Validation and AI assistance
 The revised notebook was executed from a fresh local Python kernel with the supplied CSVs without errors. ChatGPT assisted with code, interpretations, debugging and packaging; the submitter should review and be able to explain all methods and results. Git branch and merge are performed separately by the submitter.
+## Analysis Navigation
+
+- [Analysis notebook](foodsafety_part3.ipynb)
+- [Generated charts](charts/)
+- [Source datasets](data/)
+- [Python dependencies](requirements.txt)
+
+Refer to the notebook for chart interpretations, correlation analysis, inspection funnel, fairness analysis, back-testing and business briefing.
+
+Results are based on synthetic data and should not be treated as real restaurant safety ratings.
