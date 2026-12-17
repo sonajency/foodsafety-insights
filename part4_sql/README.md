@@ -672,3 +672,13 @@ WITH eligible AS (
  eligible  followed  gap
      8024      7152  872
 ```
+# FoodSafety Insights
+
+Restaurant Inspection Intelligence
+
+## Project Navigation
+
+- [Main Project](../README.md)
+- [Part 1](../part1_python_foundations/)
+- [Part 2](../part2_numpy_pandas/)
+- [Part 3](../part3_visualization_eda/)
