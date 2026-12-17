@@ -13,3 +13,9 @@ Previous visit dates use all visits; previous score and earlier poor counts use 
 
 ## AI assistance
 ChatGPT assisted with code, notebook review, portability corrections, documentation and execution testing. The student should review the code and interpretations and be able to explain them before submission.
+## Validation checklist
+
+- Check that all four CSV files are available in the data folder.
+- Run all notebook cells in order.
+- Confirm that all aggregation checks pass.
+- Review missing values, merge integrity and small sample sizes before interpreting results.
